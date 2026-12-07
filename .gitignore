@@ -1,0 +1,5 @@
+/champion_full.xml
+/champion_full.json
+*.tmp
+__pycache__/
+.DS_Store
