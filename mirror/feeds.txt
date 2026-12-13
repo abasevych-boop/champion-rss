@@ -1,0 +1,9 @@
+# шлях-на-сайті   адреса-джерела
+yahoo/all.xml      https://sports.yahoo.com/rss/
+yahoo/nfl.xml      https://sports.yahoo.com/nfl/rss/
+yahoo/nba.xml      https://sports.yahoo.com/nba/rss/
+yahoo/mlb.xml      https://sports.yahoo.com/mlb/rss/
+yahoo/nhl.xml      https://sports.yahoo.com/nhl/rss/
+yahoo/soccer.xml   https://sports.yahoo.com/soccer/rss/
+yahoo/tennis.xml   https://sports.yahoo.com/tennis/rss/
+yahoo/boxing.xml   https://sports.yahoo.com/boxing/rss/
