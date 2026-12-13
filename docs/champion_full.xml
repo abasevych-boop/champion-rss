@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>Champion.com.ua — повні тексти</title>
     <link>https://champion.com.ua/ukr/</link>
     <description>Повнотекстові новини спорту з champion.com.ua</description>
     <language>uk</language>
     <lastBuildDate>Mon, 07 Dec 2026 23:54:00 +0200</lastBuildDate>
+    <atom:link href="https://abasevych-boop.github.io/champion-rss/champion_full.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://champion.com.ua/champion/img/logo-big.png</url>
       <title>Champion.com.ua — повні тексти</title>
